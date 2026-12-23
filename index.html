@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A present for Dara</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f6b3c6">
+<meta property="og:title" content="Shushinke, open this">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;600&family=Playfair+Display:ital,wght@0,400;1,500&family=Manrope:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--pink:#f6b3c6;--sun:#f7e9b0;--red:#d81e3a;--ink:#3d0a25;--w:#fffafc}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--pink);color:var(--ink);font:17px/1.55 Outfit,Manrope,sans-serif;overflow-x:clip}
+h1,h2{font:400 clamp(48px,12vw,92px)/.98 "Instrument Serif","Playfair Display",serif;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 16px}
+section{padding:72px 16px;text-align:center}section>*{max-width:1080px;margin-inline:auto}
+button{font:600 17px Outfit,Manrope,sans-serif;color:inherit;cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:4px solid var(--red);outline-offset:4px}
+#gate{min-height:100vh;min-height:100svh;padding:32px 16px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle at 50% 58%,#fbd3de 0 22%,transparent 60%),var(--pink)}
+#gift{background:none;border:0;padding:0;width:min(82vw,46vh,400px);margin:4px 0 8px}
+#gift svg,#cake{display:block;width:100%;overflow:visible}
+#gift svg{animation:bob 2.4s ease-in-out infinite}
+#lid{transition:transform .9s cubic-bezier(.3,1.5,.6,1),opacity .9s}
+.open #lid{transform:translate(60px,-260px) rotate(35deg);opacity:0}
+.no svg{animation:shake .4s!important}
+@keyframes bob{50%{transform:translateY(-8px) rotate(1.5deg)}}
+@keyframes shake{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+#clock{display:flex;gap:10px;justify-content:center;margin:0 0 12px}
+#clock span{background:var(--w);border-radius:14px;padding:8px 6px;width:86px;font-size:15px}
+#clock b{display:block;font:400 34px/1.1 "Instrument Serif","Playfair Display",serif;font-variant-numeric:tabular-nums}
+#foot{background:none;border:0;font-weight:400;font-size:15px}
+.sun{background:var(--sun)}
+#cake{max-width:420px!important}.candle{cursor:pointer}.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .5s infinite alternate}
+#cake.wob{animation:shake .4s}.out .flame{display:none}.smoke{opacity:0}.out .smoke{animation:smoke 1.6s forwards}
+@keyframes flick{to{transform:scale(.88,1.1) rotate(3deg)}}@keyframes smoke{0%{opacity:.8}to{opacity:0;transform:translateY(-34px)}}
+#wish{font:400 26px/1.25 "Instrument Serif","Playfair Display",serif;min-height:66px;margin:16px auto 0}
+#photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:32px}
+.pol{border:0;background:none;padding:0;perspective:1200px;aspect-ratio:3/4}.pol.wide{grid-column:span 2;aspect-ratio:auto}
+.in{display:block;position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.pol[aria-pressed=true] .in{transform:rotateY(180deg)}
+.f,.b{position:absolute;inset:0;border-radius:6px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.f img{display:block;width:100%;height:100%;object-fit:cover}
+.f em{position:absolute;inset:auto 0 0;padding:36px 12px 10px;text-align:left;color:#fff;background:linear-gradient(transparent,#0009);font:400 14px/1.2 Outfit,Manrope,sans-serif;letter-spacing:.04em}
+.b{transform:rotateY(180deg);display:grid;place-items:center;padding:16px;background:#16120e;color:#ede6da;font:italic 500 clamp(19px,2.3vw,26px)/1.25 "Playfair Display",serif;text-wrap:balance}
+#vids{background:var(--red);color:#fff}#vlist{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin-top:28px}
+#vlist figure{margin:0;flex:0 1 420px}#vlist video{height:auto}#vlist video,.vp{display:grid;place-items:center;width:100%;max-height:75vh;border-radius:18px;background:#8f0f24}.vp{aspect-ratio:16/10}
+figcaption{padding-top:8px}
+#quiz .opts{display:grid;gap:12px;max-width:460px;margin:24px auto 0}
+.opts button,#next,#boom{background:var(--w);border:3px solid var(--ink);border-radius:16px;padding:12px 18px}
+.opts button{transition:transform .25s}.opts button.on{background:var(--red);color:#fff}.opts button:disabled{cursor:default}
+#react{font:400 26px/1.2 "Instrument Serif","Playfair Display",serif;min-height:64px;margin:20px auto 8px}
+#quiz h3{font:600 22px/1.3 Outfit,Manrope,sans-serif;margin:0}
+#dia{background:#16120e;color:#ede6da}#dia h2{font:400 clamp(46px,11vw,96px)/.95 "Instrument Serif","Playfair Display",serif}#dia i{color:#c7c4f0}
+#reel{scroll-margin-top:16px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,480px);gap:32px;justify-content:center;align-items:center;margin-top:32px;text-align:left}
+#ph{position:relative;aspect-ratio:9/15;border-radius:32px;border:8px solid #ede6da;background:linear-gradient(#c7c4f0 62%,#a9a4e4 62%);color:#16120e;overflow:hidden;padding:18px}
+#ph svg{position:absolute;left:12%;bottom:20%;width:76%}#ph.dead svg{transform:rotate(180deg);transition:transform .6s}#ph.dead{filter:grayscale(1)}
+#cap{position:relative;font:400 25px/1.1 "Instrument Serif","Playfair Display",serif}#vw{position:absolute;left:18px;right:18px;bottom:16px;font-size:15px}#vw b{display:block;font:400 40px/1 "Instrument Serif","Playfair Display",serif;font-variant-numeric:tabular-nums}
+#hooks{display:grid;gap:10px}#hooks button{background:#c7c4f0;color:#16120e;border:0;border-radius:22px 22px 4px 22px;padding:13px 18px;text-align:left;font-weight:400}#hooks button:disabled{opacity:.45;cursor:default}
+#dn{min-height:80px;margin:0;color:#c7c4f0}
+#letter{background:#4a0b2c;color:#fff;padding-bottom:110px}
+#paper{background:var(--w);color:var(--ink);max-width:620px;padding:36px 28px;margin:28px auto;text-align:left;font:400 20px/1.5 "Playfair Display",serif;transform:rotate(-1deg)}
+#boom{background:var(--sun);color:var(--ink)}
+#mute{position:fixed;right:14px;bottom:14px;z-index:9;background:var(--w);border:3px solid var(--ink);border-radius:99px;padding:6px 18px}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
+@media(max-width:700px){#reel{grid-template-columns:minmax(0,1fr)}#ph{width:min(260px,100%);margin:auto}#photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pol.wide{aspect-ratio:4/3}}
+@media(max-width:700px){#mute{right:10px;bottom:10px;font-size:14px;padding:4px 14px;border-width:2px}section{padding-block:56px}}
+@media(max-width:700px) and (max-height:640px){#gate{padding:16px}#gate h1{font-size:40px;margin:0}#gift{width:min(70vw,40vh)}#clock{margin:0 0 6px}#clock span{padding:5px 6px}#clock b{font-size:28px}#hint{margin:0}#party>.sun:first-child{padding-block:22px 40px}#party>.sun:first-child h2{font-size:42px;margin:0 0 4px}#party>.sun:first-child p{margin:0}#cake{width:min(100%,68vh)!important}#wish{margin-top:8px;min-height:40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<section id="gate">
+  <h1>Shushinke, open this</h1>
+  <button id="gift" aria-label="Unwrap the present"><svg viewBox="0 0 400 390">
+    <ellipse cx="200" cy="372" rx="165" ry="14" fill="#3d0a25" opacity=".22"/>
+    <path d="M60 170h280v190q0 12-12 12H72q-12 0-12-12z" fill="#ffd23f"/><path d="M270 170h70v190q0 12-12 12h-58z" fill="#f2b91f"/>
+    <g fill="#ff7fa5"><circle cx="100" cy="220" r="11"/><circle cx="140" cy="275" r="11"/><circle cx="95" cy="325" r="11"/><circle cx="265" cy="225" r="11"/><circle cx="305" cy="275" r="11"/><circle cx="262" cy="328" r="11"/></g>
+    <path d="M175 170h50v202h-50z" fill="#d81e3a"/>
+    <g id="lid"><rect x="42" y="118" width="316" height="62" rx="12" fill="#ffdf70"/><path d="M175 118h50v62h-50z" fill="#ef3a55"/>
+    <path d="M200 118C150 20 60 20 78 78c10 32 70 42 122 40zM200 118c50-98 140-98 122-40-10 32-70 42-122 40z" fill="#d81e3a"/><path d="M192 108C160 60 110 50 108 76c0 20 44 30 84 32zM208 108c32-48 82-58 84-32 0 20-44 30-84 32z" fill="#8f0f24"/><circle cx="200" cy="112" r="21" fill="#ef3a55"/></g>
+  </svg></button>
+  <div id="clock" role="timer"></div><p id="hint"></p><button id="foot" lang="bg">от жужка</button>
+</section>
+<main id="party" hidden>
+  <section class="sun"><h2 id="hb" tabindex="-1">Happy birthday, fatty</h2><p>Tap the candles.</p>
+    <svg id="cake" viewBox="0 0 360 350"></svg><p id="wish" aria-live="polite"></p></section>
+  <section><h2>Us</h2><p>Tap to flip.</p><div id="photos"></div></section>
+  <section id="vids"><h2>Our music career</h2><div id="vlist"></div></section>
+  <section id="dia"><h2>THE FATTY <i>diaries</i></h2><p>Sorry, had to.</p>
+    <div id="reel"><div id="ph"><div id="cap">Your birthday reel</div><svg viewBox="0 0 200 170" aria-hidden="true"><ellipse cx="100" cy="158" rx="92" ry="10" fill="#16120e" opacity=".25"/><rect x="25" y="70" width="150" height="86" rx="16" fill="#ede6da"/><path d="M25 86q0-18 18-18h114q18 0 18 18v12q-12 18-25 0-12 20-25 0-12 18-25 0-12 20-25 0-12 18-25 0-12 18-25 0z" fill="#d81e3a"/><path d="M94 32h12v36H94z" fill="#fffafc"/><path d="M100 4c12 15 9 26 0 26s-12-11 0-26z" fill="#f4511e"/><circle cx="75" cy="120" r="6"/><circle cx="125" cy="120" r="6"/><path d="M84 132q16 16 32 0" fill="none" stroke="#16120e" stroke-width="5" stroke-linecap="round"/></svg><div id="vw"><b>0</b>views</div></div>
+    <div><p>You do this for a living. Pick a hook.</p><p id="dn" aria-live="polite">0 views so far.</p><div id="hooks"></div></div></div>
+    </section>
+  <section id="quiz" class="sun"><h2>Quiz</h2><div id="qbox"></div></section>
+  <section id="letter"><h2>Ok, serious for a second</h2><div id="paper" lang="bg"></div><button id="boom">Fireworks</button></section>
+</main>
+<button id="mute" hidden>Pause music</button><canvas id="fx"></canvas>
+<script src="content.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),C=CARD;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// confetti and fireworks
+const cv=$('fx'),g=cv.getContext('2d'),cols=['#ffd23f','#ff7fa5','#d81e3a','#fffafc','#ff9f1c'];let bits=[],run=0;
+const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener('resize',size);
+const tick=()=>{g.clearRect(0,0,cv.width,cv.height);bits=bits.filter(b=>b.l>0&&b.y<cv.height+20);
+  for(const b of bits){b.x+=b.vx;b.y+=b.vy;b.vy+=b.g;b.vx*=.985;b.vy*=.985;b.l-=1;b.a+=.15;g.save();g.globalAlpha=Math.min(1,b.l/30);g.translate(b.x,b.y);g.rotate(b.a);g.fillStyle=b.c;g.fillRect(-b.s/2,-b.s/4,b.s,b.s/2);g.restore()}
+  if(bits.length)requestAnimationFrame(tick);else run=0};
+const burst=(x,y,n,p,gr)=>{if(calm)return;for(let i=0;i<n;i++){const a=Math.random()*6.283,v=Math.random()*p;bits.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-p*.25,g:gr,l:70+Math.random()*80,a,s:7+Math.random()*8,c:cols[i%5]})}if(!run){run=1;requestAnimationFrame(tick)}};
+const show=()=>{for(let i=0;i<9;i++)setTimeout(()=>burst(innerWidth*(.12+Math.random()*.76),innerHeight*(.12+Math.random()*.45),70,11,.07),i*420)};
+// music: her song, or a music-box Happy Birthday
+let song=null,ac=null,timer=0,on=false,want=false;
+if(C.song){song=new Audio(C.song);song.loop=true;song.preload='auto'}
+const T=[[67,.75],[67,.25],[69,1],[67,1],[72,1],[71,2],[67,.75],[67,.25],[69,1],[67,1],[74,1],[72,2],[67,.75],[67,.25],[79,1],[76,1],[72,1],[71,1],[69,2],[77,.75],[77,.25],[76,1],[72,1],[74,1],[72,3]];let k=0;
+const note=()=>{const [m,d]=T[k];k=(k+1)%T.length;const t=ac.currentTime;for(const [h,v] of [[1,.16],[2,.05]]){const o=ac.createOscillator(),e=ac.createGain();o.type='triangle';o.frequency.value=440*2**((m-57)/12)*h;e.gain.setValueAtTime(v,t);e.gain.exponentialRampToValueAtTime(.001,t+d*.5+.5);o.connect(e).connect(ac.destination);o.start(t);o.stop(t+d*.5+.6)}timer=setTimeout(note,d*480+(k?0:1500))};
+const label=()=>$('mute').textContent=on?'Pause music':'Play music';
+const play=()=>{if(on)return;on=true;if(song)song.play().catch(()=>{song=null;on=false;if(want)play();else label()});else{ac??=new (window.AudioContext||webkitAudioContext)();ac.resume();note()}label()};
+const stop=()=>{on=false;if(song)song.pause();clearTimeout(timer);label()};
+$('mute').onclick=()=>{want=!on;on?stop():play()};
+// gate
+let nag=0,nagAt=0,preview=location.hash==='#preview',opened=false,taps=0,iv=0;const ready=()=>preview||Date.now()>=C.opens;
+const clock=()=>{const r=ready();$('clock').hidden=r;if(r||Date.now()-nagAt>4000)$('hint').textContent=r?'Sound on.':'Opens at midnight.';
+  if(r){clearInterval(iv);return}const s=Math.ceil((C.opens-Date.now())/1000);$('clock').innerHTML=[[s/3600|0,'hours'],[(s/60|0)%60,'minutes'],[s%60,'seconds']].map(([n,l])=>`<span><b>${String(n).padStart(2,'0')}</b>${l}</span>`).join('')};
+iv=setInterval(clock,1000);clock();
+$('foot').onclick=()=>{if(++taps>=5){preview=true;clock()}};
+$('gift').onclick=()=>{if(opened)return;if(!ready()){$('gift').classList.remove('no');void $('gift').offsetWidth;$('gift').classList.add('no');$('hint').textContent=C.nags[nag++%C.nags.length];nagAt=Date.now();return}
+  opened=true;want=true;play();const el=document.documentElement;if(innerWidth<=1024)try{(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el)?.catch?.(()=>{})}catch{}$('gate').classList.add('open');burst(innerWidth/2,innerHeight*.5,220,20,.16);
+  setTimeout(()=>{$('gate').hidden=true;$('party').hidden=false;$('mute').hidden=false;scrollTo(0,0);$('hb').focus({preventScroll:true});burst(innerWidth/2,innerHeight*.3,120,16,.12)},calm?0:1100)};
+$('hb').style.outline='none';
+// cake
+const drip=(y,x,w)=>{let d=`M${x} ${y}h${w}v22`;const n=w/30;for(let i=0;i<n;i++)d+=`q-15 ${i%2?34:14} -30 0`;return d+'z'};
+$('cake').innerHTML=`<ellipse cx="180" cy="326" rx="172" ry="18" fill="#fffafc"/><rect x="30" y="215" width="300" height="106" rx="14" fill="#ff7fa5"/><path d="${drip(212,30,300)}" fill="#fffafc"/><rect x="60" y="118" width="240" height="100" rx="14" fill="#d81e3a"/><path d="${drip(115,60,240)}" fill="#ffb3c8"/><text x="180" y="196" text-anchor="middle" font-family="Instrument Serif","Playfair Display",serif font-size="32" fill="#fff">${esc(C.to)}</text>`+[60,105,150,195,240].map((x,i)=>x+30).map((x,i)=>`<g class="candle" role="button" tabindex="0" aria-label="Candle ${i+1}"><rect x="${x-22}" y="10" width="44" height="108" fill="transparent"/><rect x="${x-6}" y="66" width="12" height="52" rx="3" fill="${i%2?'#fffafc':'#ff7fa5'}"/><path d="M${x-6} 84l12-8v9l-12 8zM${x-6} 104l12-8v9l-12 8z" fill="#d81e3a"/><path d="M${x} 66v-7" stroke="#3d0a25" stroke-width="2"/><path class="flame" d="M${x} 24c16 20 12 36 0 36s-16-16 0-36z" fill="#f4511e"/><path class="flame" d="M${x} 40c7 9 5 18 0 18s-7-9 0-18z" fill="#fff3b0"/><path class="smoke" d="M${x} 56q-8-10 0-18t0-18" fill="none" stroke="#3d0a25" stroke-width="3"/></g>`).join('');
+let left=5,trick=true,poke=0;const cake=$('cake');
+cake.addEventListener('click',e=>{if(!e.target.closest('.candle')){$('wish').textContent=C.pokes[poke++%C.pokes.length];cake.classList.remove('wob');void cake.getBoundingClientRect();cake.classList.add('wob')}});
+const blow=c=>{if(c.classList.contains('out'))return;c.classList.add('out');left--;$('wish').textContent=left?`${left} left`:'Ok, now you\'re old.';if(!left&&trick){trick=false;$('wish').textContent='Nice.';setTimeout(()=>{left=2;[1,3].forEach(i=>document.querySelectorAll('.candle')[i].classList.remove('out'));$('wish').textContent='Two came back.'},1500);return}if(!left){burst(innerWidth/2,innerHeight*.35,200,18,.13)}};
+document.querySelectorAll('.candle').forEach(c=>{c.onclick=()=>blow(c);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow(c)}}});
+// photos and videos
+$('photos').innerHTML=C.photos.map((p,i)=>`<button class="pol${p.wide?' wide':''}" aria-pressed="false"><span class="in"><span class="f">${p.src?`<img src="${esc(p.src)}" alt="${esc(p.front)}" loading="lazy">`:'<span class="ph">Photo goes here</span>'}<em>${esc(p.front)}</em></span><span class="b" lang="bg">${esc(p.back)}</span></span></button>`).join('');
+document.querySelectorAll('.pol').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
+$('vids').hidden=!C.videos.length;
+$('vlist').innerHTML=C.videos.map(v=>`<figure>${v.src?`<video src="${esc(v.src)}" poster="${esc(v.poster)}" width="1280" height="720" controls playsinline preload="metadata"></video>`:'<div class="vp">Video goes here</div>'}<figcaption>${esc(v.title)}</figcaption></figure>`).join('');
+const vs=[...document.querySelectorAll('video')];vs.forEach(v=>{v.onplay=()=>{vs.forEach(o=>o!==v&&o.pause());stop()};v.onpause=v.onended=()=>setTimeout(()=>{if(want&&vs.every(o=>o.paused))play()},300)});
+// the fatty diaries
+$('hooks').innerHTML=C.hooks.map(h=>`<button>${esc(h)}</button>`).join('');
+let tries=0,busy=false;const hb=[...document.querySelectorAll('#hooks button')],num=$('vw').firstChild;
+const count=(to,ms,done)=>{const t0=performance.now();const f=t=>{const k=Math.min(1,Math.max(0,t-t0)/ms);num.textContent=Math.floor(to*k*k).toLocaleString('en');k<1?requestAnimationFrame(f):done()};requestAnimationFrame(f)};
+hb.forEach((b,i)=>b.onclick=()=>{if(busy)return;busy=true;b.disabled=true;const hit=C.hits[i];if(!hit)tries++;$('ph').classList.remove('dead');$('cap').textContent=C.hooks[i];$('dn').textContent='Posting...';if(innerWidth<=700)$('reel').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+  if(hit)count(hit,1800,()=>{$('dn').textContent=C.flops[i];busy=false;burst(innerWidth/2,innerHeight*.4,160,16,.12)});
+  else if(tries<3)count(200,900,()=>{$('ph').classList.add('dead');$('dn').textContent=C.flops[i];busy=false});
+  else count(24000000,2200,()=>{num.textContent='24M';$('dn').textContent=C.viral;busy=false;burst(innerWidth/2,innerHeight*.4,220,18,.12)})});
+// quiz
+let q=0;const ask=()=>{const Q=C.quiz[q];if(!Q){$('qbox').innerHTML='<h3>You passed</h3><p id="react">Barely.</p>';burst(innerWidth/2,innerHeight*.4,160,16,.12);return}
+  $('qbox').innerHTML=`<p>Question ${q+1} of ${C.quiz.length}</p><h3>${esc(Q.q)}</h3><div class="opts">${Q.a.map(a=>`<button>${esc(a[0])}</button>`).join('')}</div><p id="react" aria-live="polite"></p><button id="next" style="visibility:hidden">${q+1<C.quiz.length?'Next question':'Done'}</button>`;
+  const bs=[...document.querySelectorAll('.opts button')];let dodge=0;bs.forEach((b,i)=>b.onclick=()=>{if(Q.a[i][2]&&dodge<3){dodge++;b.style.transform=`translate(${[18,-22,10][dodge-1]}%,${[-70,60,-40][dodge-1]}%) rotate(${[8,-10,5][dodge-1]}deg) scale(${1-dodge*.12})`;$('react').textContent=['No.','Nope.','Really?'][dodge-1];return}b.style.transform='';bs.forEach(x=>x.disabled=true);b.classList.add('on');$('react').textContent=Q.a[i][1];$('next').style.visibility='visible'});$('next').onclick=()=>{q++;ask()}};ask();
+// letter
+$('paper').innerHTML=C.letter.map(p=>`<p>${esc(p)}</p>`).join('')+`<p>${esc(C.from)}</p>`;let bn=0;$('boom').onclick=()=>{show();$('boom').textContent=C.booms[Math.min(bn++,C.booms.length-1)]};
+let seen=false;const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!seen){seen=true;show()}},{threshold:.4});io.observe($('paper'));
+}</script></body></html>
